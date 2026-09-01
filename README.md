@@ -22,7 +22,7 @@ Currently working across **AI research, ARC-AGI, VEX V5 robotics, C++, Python, a
 
 ### 🧠 Synapse
 
-**[Synapse](https://github.com/River-Vora/Synapse)** is my main AI research project: a Python-based neural simulation inspired by biological brains.
+**Synapse** is my main AI research project: a Python-based neural simulation inspired by biological brains.
 
 It explores:
 
