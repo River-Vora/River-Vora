@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=1000&center=true&vCenter=true&width=435&lines=AI+and+neuromorphic+computing+software;VEX+V5+and+robotics+engineering+and+code)](https://git.io/typing-svg)
 <!--
 **River-Vora/River-Vora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
